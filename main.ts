@@ -1,5 +1,4 @@
-// Best AI Video Formula for Animation — entry program.
-// Writes the entry text to /output/entry.txt, or $MAKEFUN_OUTPUT_DIR/entry.txt locally.
+// Best AI Video Formula for Animation — entry program, revised for submission.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -9,5 +8,3 @@ const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), entry + "\n", "utf8");
 console.log(`entry.txt written: ${[...entry].length} characters`);
-
-// Verified locally: entry length is within the bounty gate.
